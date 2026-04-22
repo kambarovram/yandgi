@@ -1,0 +1,403 @@
+ /* .box{
+    display: flex;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    font-size: 50px;
+    color: white;
+}
+.div{
+    width: 200px;
+    height: 200px;
+    background-color:green;
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+    color: white;
+}  */
+
+
+
+
+
+
+
+/* 
+.btn{
+    width: 200px;
+    height: 100px;
+} */
+ /* #box{
+    width: 200px;
+    height: 200px;
+    background-color: green;
+ } */
+
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.app {
+  width: 350px;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  text-align: center;
+  color: white;
+}
+
+.app h1 {
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+.input-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#task-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+#add-btn {
+  width: 40px;
+  border: none;
+  border-radius: 10px;
+  background: #00c9a7;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#add-btn:hover {
+  background: #00a78e;
+  transform: scale(1.1);
+}
+
+#task-list {
+  list-style: none;
+}
+
+#task-list li {
+  background: rgba(255,255,255,0.2);
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: left;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+#task-list li:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+#task-list li.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+.box{
+    display: flex;
+    justify-content: center;
+} */
+/* 
+.box1{
+    width: 200px;
+    height: 200px;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: white;
+    border-radius: 20px;
+}
+.box2{
+     width: 200px;
+    height: 200px;
+    background-color: gray;
+    display: flex;
+    margin-bottom: 20px;
+    justify-content: center;
+    font-size: 48px;
+    color: white;
+    border-radius: 20px;
+}
+.box3{
+     width: 200px;
+     margin-bottom: 20px;
+    height: 200px;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    font-size: 48px;
+    color: white;
+    border-radius: 20px;
+}
+.box4{
+     width: 200px;
+    height: 200px;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: white;
+    border-radius: 20px;
+}
+.box5{
+     width: 200px;
+    height: 200px;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: white;
+    border-radius: 20px;
+}
+.box6{
+     width: 200px;
+    height: 200px;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: white;
+    border-radius: 20px;
+}
+.box7{
+     width: 200px;
+    height: 200px;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: white;
+    border-radius: 20px;
+}
+.box8{
+     width: 200px;
+    height: 200px;
+    background-color: gray;
+    display: flex;
+    margin-bottom: 20px;
+    justify-content: center;
+    font-size: 48px;
+    color: white;
+    border-radius: 20px;
+}
+.box9{
+     width: 200px;
+    height: 200px;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: white;
+    border-radius: 20px;
+}
+.box10{
+     width: 200px;
+    height: 200px;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    font-size: 48px;
+    color: white;
+    margin-bottom: 20px;
+    border-radius: 20px;
+}
+.div{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+} */
+
+
+
+/* .nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0f172a;
+  color: white;
+  padding: 15px 20px;
+}
+
+.yul {
+  position: absolute;
+  top: -300px;
+  left: 0;
+  width: 100%;
+  background: #38bdf8;
+  list-style: none;
+  padding: 30px;
+  margin: 0;
+  text-align: center;
+  transition: all 0.5s ease;
+}
+
+.li {
+  margin-top: 15px ;
+}
+
+.link {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+}
+.show {
+  top: 120px;
+}
+ */
+
+
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eaeaea;
+}
+ body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(-45deg, #162446, #3f2222, #0ea4e9e3, #22c5afe8);
+  background-size: 400% 400%;
+  animation: bg 10s ease infinite;
+  color: white;
+}
+@keyframes bg {
+  0% {
+    background-position: 0%;
+  }
+  50% {
+    background-position: 100%;
+  }
+  100% {
+    background-position: 0%;
+  }
+}
+
+.box {
+  width: 320px;
+  background-color:rgb();
+  padding: 30px 20px;
+  border-radius: 20px;
+  text-align: center;
+  
+  
+}
+.box{
+  width: 320px;
+  padding: 25px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  margin: 100px auto;
+  color: white;
+}
+
+.h1 {
+  margin-bottom: 25px;
+  color: #000;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: #eee;
+  font-size: 14px;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 10px;
+    margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(-45deg, #162446, #3f2222, #0ea5e9, #22c55e);
+  background-size: 200% 200%;
+  animation: bg 50s ease infinite;
+  color: white;
+}
+
+form button a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+form button:hover{
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+form a {
+  display: block;
+  margin-top: 15px;
+  color: blue;
+  text-decoration: underline;
+  font-size: 14px;
+  font-size: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
